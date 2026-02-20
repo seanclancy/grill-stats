@@ -19,7 +19,7 @@ classifiers = [
 ]
 dependencies = [
     "flask>=2.3.3,<3.0.0",
-    "requests==2.31.0",
+    "requests==2.32.4",
     "homeassistant-api==5.0.0",
     "python-dotenv==1.0.0",
     "apscheduler==3.10.4",
@@ -31,7 +31,7 @@ dependencies = [
     "Flask-Bcrypt==1.0.1",
     "Flask-Migrate==4.0.5",
     "Flask-SocketIO==5.3.6",
-    "werkzeug==2.3.7",
+    "werkzeug==3.1.6",
     "flask-testing==0.8.1",
     "psycopg2-binary==2.9.9",
     "redis==5.0.1",
