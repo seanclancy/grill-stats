@@ -1,5 +1,5 @@
 flask==2.3.3
-requests==2.31.0
+requests==2.32.4
 pydantic==2.4.2
 python-dotenv==1.0.0
 influxdb==5.3.1
@@ -11,5 +11,5 @@ opentelemetry-instrumentation-flask==0.41b0
 opentelemetry-instrumentation-requests==0.41b0
 prometheus-client==0.17.1
 structlog==23.1.0
-gunicorn==21.2.0
+gunicorn==22.0.0
 asyncio
